@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Arnhem Verteld</title>
+    <description>Arnhem Verteld: verhalen over plekken in Arnhem, bij de website en app Arnhem Onderweg (arnhem-onderweg.barkr.nl). Voor inwoners, bezoekers, studenten en docenten. Eerste thema: de Romeinen in en rond Arnhem, in drie afleveringen. Gemaakt met AI uit een brondocument.</description>
+    <language>nl</language>
+    <link>https://legalfiction.github.io/podcast-feeds/arnhem-verteld.xml</link>
+    <atom:link href="https://legalfiction.github.io/podcast-feeds/arnhem-verteld.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 10 Dec 2026 13:37:49 GMT</lastBuildDate>
+    <itunes:language>nl</itunes:language>
+    <itunes:author>Arnhem Verteld</itunes:author>
+    <itunes:image href="https://legalfiction.github.io/podcast-feeds/arnhem-verteld.jpg"/>
+    <image><url>https://legalfiction.github.io/podcast-feeds/arnhem-verteld.jpg</url><title>Arnhem Verteld</title><link>https://legalfiction.github.io/podcast-feeds/arnhem-verteld.xml</link></image>
+
+    <itunes:summary>Arnhem Verteld: verhalen over plekken in Arnhem, bij de website en app Arnhem Onderweg (arnhem-onderweg.barkr.nl). Voor inwoners, bezoekers, studenten en docenten. Eerste thema: de Romeinen in en rond Arnhem, in drie afleveringen. Gemaakt met AI uit een brondocument.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:category text="History"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>01 De Romeinen: wie waren ze en wat deden ze in Nederland</title>
+      <description>Aflevering 1 van 3 van Arnhem Verteld over de Romeinen in en rond Arnhem: wie de Romeinen waren, hoe hun leger en bestuur werkten, de legerkampen bij Nijmegen, de Bataven en hun opstand en de limes langs de Rijn.</description>
+      <itunes:summary>Aflevering 1 van 3 van Arnhem Verteld over de Romeinen in en rond Arnhem: wie de Romeinen waren, hoe hun leger en bestuur werkten, de legerkampen bij Nijmegen, de Bataven en hun opstand en de limes langs de Rijn.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 13:37:49 GMT</pubDate>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1nPkuc6KyciKEMLDcveGYg3PSL9iAOpcx&amp;export=download&amp;confirm=t" length="16434402" type="audio/mp4"/>
+      <itunes:duration>00:30:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+
+      <guid isPermaLink="false">1nPkuc6KyciKEMLDcveGYg3PSL9iAOpcx</guid>
+    </item>
+  </channel>
+</rss>
